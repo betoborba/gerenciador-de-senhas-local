@@ -1,7 +1,6 @@
 {
   "dependencies": {
     "bcrypt": "^5.1.1",
-    "type": "module"
-  },
-  "type": "module"
+    "prompt-sync": "^4.2.0"
+  }
 }
