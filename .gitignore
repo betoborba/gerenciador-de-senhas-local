@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Banco de dados
+data/
+dump/
+backups/
+*.bson
+
+# Credenciais
+*.pem
+*.key
+
+# Editor
+.vscode/
